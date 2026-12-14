@@ -1,3 +1,4 @@
+import os
 import threading
 from functools import partial
 from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
@@ -8,7 +9,7 @@ url=f'http://127.0.0.1:{s.server_port}/'
 with sync_playwright() as p:
  for model in ('Pixel 7','iPhone 13'):
   opts=p.devices[model].copy();opts.pop('default_browser_type',None)
-  browser=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox'])
+  browser=p.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH'),args=['--no-sandbox'])
   ctx=browser.new_context(**opts)
   page=ctx.new_page()
   errors=[]
