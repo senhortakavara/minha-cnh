@@ -18,3 +18,6 @@ Static Site sem servidor próprio. URL pública: usar a atribuída pelo Render a
 - [Portal MG: 1ª habilitação](https://www.mg.gov.br/servico/obter-1a-habilitacao-cnh-ou-acc)
 - [Manual de prova eletrônica MG](https://manual.transito.mg.gov.br/habilitacao/siaex/prova-eletronica)
 - [SAMU 192](https://www.gov.br/saude/pt-br/composicao/saes/samu-192)
+
+## Catálogo oficial de sinalização
+O menu **Placas** apresenta 225 imagens com identificação e referência direta da fonte: 57 sinais de regulamentação do índice do Volume I, 73 de advertência do Volume II (incluindo 4 sinais VLT) e 95 pictogramas do apêndice do Volume III. Pictograma não é o mesmo que um painel completo: destinos, legendas e setas admitem combinações variáveis. Os nove volumes ficam disponíveis pelo guia integrado. Os treinos visual e por situação são autorais e independentes do banco de prova.

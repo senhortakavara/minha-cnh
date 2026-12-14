@@ -15,3 +15,9 @@
 
 ## Limites
 Emulação de tamanho e toque não substitui teste em iPhone/Android físicos. Voz audível e instalação pelo menu dependem do sistema e não foram confirmadas em aparelhos físicos. A validação automatizada verifica estrutura e comportamento, não substitui revisões periódicas do texto e da legislação.
+
+## Atualização do catálogo de sinalização
+- 225 imagens com código único e página do manual: 57 de regulamentação, 73 de advertência (69 da lista-base e 4 variantes VLT) e 95 pictogramas de indicação. Os arquivos foram verificados para decodificação, dimensão, conteúdo único e inclusão no cache offline.
+- A galeria anterior de 33 ilustrações foi substituída, não adicionada à contagem. Os conteúdos autorais e 505 questões da prova de treino permanecem.
+- O guia integrado cobre os nove volumes do MBST. Há seis esquemas didáticos e nove situações comentadas, além de rodadas sorteadas de 12 imagens.
+- Foram verificadas busca com e sem separadores, filtros e contagens, paginação, os nove links, todos os passos de uma rodada visual e acesso sem rede após o cache. Os testes foram executados em dimensões de Pixel 7 e iPhone 13 emuladas.

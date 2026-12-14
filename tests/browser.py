@@ -30,9 +30,36 @@ with sync_playwright() as p:
   page.get_by_role('button',name='Marcar como estudada e continuar').click()
   assert page.evaluate('JSON.parse(localStorage.getItem("minhacnh_completed"))').count(0)==1
   page.locator('[data-nav="signs"]').click()
-  assert page.locator('.sign').count()==33
-  page.locator('#signSearch').fill('pista escorregadia')
-  assert page.locator('.sign').count()==1
+  page.wait_for_selector('.sg-card')
+  assert '225 resultados' in page.locator('#sg-count').inner_text()
+  assert page.locator('.sg-card').count()==20
+  filter_counts={'Regulamentação':57,'Advertência':73,'Indicação e serviços':95}
+  for group,total in filter_counts.items():
+   page.get_by_role('button',name=group,exact=True).click()
+   assert str(total)+' resultados' in page.locator('#sg-count').inner_text()
+  page.get_by_role('button',name='Todos',exact=True).click()
+  page.get_by_role('button',name='Próxima',exact=True).click()
+  assert 'página 2' in page.locator('#sg-count').inner_text()
+  page.locator('#sg-search').fill('A41')
+  assert page.locator('.sg-card').count()==1
+  assert 'Cruz de Santo André' in page.locator('.sg-card').inner_text()
+  page.locator('#sg-search').fill('PARE')
+  assert 'R-1' in page.locator('.sg-card').first.inner_text()
+  page.locator('#sg-search').fill('')
+  page.get_by_role('button',name='Guia e manuais').click()
+  assert page.locator('.sg-guide a').count()==9
+  assert page.locator('.sg-diagram').count()==6
+  page.get_by_role('button',name='Treinar',exact=True).click()
+  page.get_by_role('button',name='Treinar 12 imagens').click()
+  for i in range(12):
+   assert page.locator('.sg-large img').evaluate('(e) => e.complete && e.naturalWidth > 0')
+   page.locator('.option').first.click()
+   assert page.locator('.note').is_visible()
+   page.locator('#sg-next').click()
+  assert 'de 12' in page.locator('main').inner_text()
+  page.locator('#sg-again').click()
+  page.get_by_role('button',name='Treinar situações da prova').click()
+  assert 'Questão 1 de 9' in page.locator('main').inner_text()
   page.locator('[data-nav="quiz"]').click()
   page.get_by_role('button',name='Iniciar simulado').click()
   assert page.locator('#clock').is_visible()
@@ -62,6 +89,9 @@ with sync_playwright() as p:
   ctx.set_offline(True)
   page.reload()
   assert page.get_by_role('heading',name='Vamos conquistar a sua CNH?').is_visible()
+  page.locator('[data-nav="signs"]').click()
+  page.wait_for_selector('.sg-card')
+  assert '225 resultados' in page.locator('#sg-count').inner_text()
   assert not errors,errors
   print(model+': fluxo validado em Chromium, dispositivo emulado')
   browser.close()
