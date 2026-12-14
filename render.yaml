@@ -1,0 +1,8 @@
+services:
+  - type: web
+    runtime: static
+    name: minha-cnh
+    branch: main
+    buildCommand: 'true'
+    staticPublishPath: ./public
+    autoDeployTrigger: commit
