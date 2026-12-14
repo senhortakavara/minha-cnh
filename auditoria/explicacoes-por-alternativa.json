@@ -1,0 +1,298 @@
+{
+  "status": "rascunho — não publicar; primeiro lote de 16/505, indexação a partir de zero",
+  "sources": {
+    "CTB": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "MBST": "https://www.gov.br/transportes/pt-br/assuntos/transito/senatran/manuais-brasileiros-de-sinalizacao-de-transito",
+    "CONTRAN": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10202025.pdf"
+  },
+  "entries": [
+    {
+      "id": 0,
+      "question": "Qual a categoria para dirigir um automóvel de passeio comum?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 1,
+      "reference": "CTB, art. 143",
+      "rationales": [
+        "A é a categoria dos veículos motorizados de duas ou três rodas, não a do automóvel da pergunta.",
+        "B é a categoria que abrange o automóvel comum de passeio.",
+        "C é a categoria associada aos veículos de carga acima dos limites da B. Não é exigida para esse carro.",
+        "D é a categoria associada ao transporte de passageiros com mais de oito lugares, sem contar o motorista."
+      ]
+    },
+    {
+      "id": 1,
+      "question": "Por quanto tempo vale a Permissão para Dirigir?",
+      "options": [
+        "6 meses",
+        "1 ano",
+        "2 anos",
+        "5 anos"
+      ],
+      "correctIndex": 1,
+      "reference": "CTB, art. 148, § 2º",
+      "rationales": [
+        "Seis meses são apenas metade da validade legal da PPD.",
+        "A validade da Permissão para Dirigir é de um ano.",
+        "O prazo de dois anos não é o período da permissão inicial.",
+        "Cinco anos podem aparecer como prazo de exame de aptidão em outra situação, mas não como validade da PPD."
+      ]
+    },
+    {
+      "id": 2,
+      "question": "O que impede obter a CNH definitiva no período da PPD?",
+      "options": [
+        "Uma infração leve",
+        "Uma infração média isolada",
+        "Uma infração grave",
+        "Nenhuma infração"
+      ],
+      "correctIndex": 2,
+      "reference": "CTB, art. 148, § 3º",
+      "rationales": [
+        "Uma infração leve não está entre as que impedem receber a definitiva por esse critério.",
+        "Uma única infração média não é reincidência. O impedimento por infração média exige reincidência.",
+        "Uma única infração grave durante a PPD já é suficiente para impedir a obtenção da definitiva.",
+        "Sem infrações, não há impedimento por infração durante o período da PPD."
+      ]
+    },
+    {
+      "id": 3,
+      "question": "Qual órgão estabelece normas nacionais de trânsito?",
+      "options": [
+        "SAMU",
+        "CONTRAN",
+        "Corpo de Bombeiros",
+        "Polícia Militar"
+      ],
+      "correctIndex": 1,
+      "reference": "CTB, arts. 7º e 12",
+      "rationales": [
+        "O SAMU atende urgências médicas, não regulamenta o trânsito.",
+        "O CONTRAN estabelece normas e diretrizes nacionais de trânsito.",
+        "Os Bombeiros atuam no resgate e em emergências, não na regulamentação nacional do trânsito.",
+        "A Polícia Militar pode atuar na fiscalização conforme suas atribuições, mas não é o órgão normativo nacional."
+      ]
+    },
+    {
+      "id": 4,
+      "question": "Qual documento comprova o licenciamento do veículo?",
+      "options": [
+        "RG",
+        "CPF",
+        "CRLV",
+        "Título de eleitor"
+      ],
+      "correctIndex": 2,
+      "reference": "CTB, arts. 130 e 131",
+      "rationales": [
+        "O RG identifica uma pessoa, não comprova o licenciamento de um veículo.",
+        "O CPF identifica o contribuinte, não comprova que o veículo foi licenciado.",
+        "O CRLV reúne as informações de registro e licenciamento do veículo.",
+        "O título de eleitor é um documento eleitoral, não de trânsito."
+      ]
+    },
+    {
+      "id": 5,
+      "question": "Em regra, qual a validade do exame de aptidão para condutor de 45 anos?",
+      "options": [
+        "3 anos",
+        "5 anos",
+        "10 anos",
+        "20 anos"
+      ],
+      "correctIndex": 2,
+      "reference": "CTB, art. 147, §§ 2º e 4º",
+      "rationales": [
+        "Três anos é o prazo geral a partir dos 70 anos, não aos 45.",
+        "Cinco anos é o prazo geral dos 50 aos 69 anos, não aos 45.",
+        "Aos 45 anos, o prazo geral do exame é de dez anos, sujeito a redução por critério médico.",
+        "Vinte anos não é o prazo geral de exame previsto para essa idade."
+      ]
+    },
+    {
+      "id": 6,
+      "question": "Quantos acertos são exigidos em 30 questões na prova teórica?",
+      "options": [
+        "15",
+        "18",
+        "20",
+        "25"
+      ],
+      "correctIndex": 2,
+      "reference": "Resolução CONTRAN 1.020/2025, art. 34",
+      "rationales": [
+        "Quinze acertos são metade da prova e ficam abaixo do mínimo.",
+        "Dezoito acertos ficam dois abaixo do mínimo oficial.",
+        "O mínimo oficial é de vinte acertos. A meta de 27 no site é apenas de preparação.",
+        "Vinte e cinco acertos aprovam, mas não são o mínimo exigido."
+      ]
+    },
+    {
+      "id": 7,
+      "question": "Qual sinal prevalece em caso de conflito?",
+      "options": [
+        "Placa",
+        "Ordem do agente",
+        "Semáforo",
+        "Regra geral"
+      ],
+      "correctIndex": 1,
+      "reference": "CTB, art. 89",
+      "rationales": [
+        "A placa orienta quando não contraria uma ordem do agente, que tem prioridade.",
+        "A ordem do agente prevalece sobre sinais e regras gerais em caso de conflito.",
+        "O semáforo prevalece sobre os demais sinais, mas não sobre a ordem do agente.",
+        "A regra geral é aplicada quando não é afastada por um comando que tenha prioridade."
+      ]
+    },
+    {
+      "id": 8,
+      "question": "O que significa uma placa octogonal vermelha?",
+      "options": [
+        "Dê a preferência",
+        "Parada obrigatória",
+        "Estacionamento permitido",
+        "Via sem saída"
+      ],
+      "correctIndex": 1,
+      "reference": "MBST I, R-1",
+      "rationales": [
+        "Dê a preferência é a placa triangular invertida, não a octogonal.",
+        "A placa octogonal vermelha é o PARE. A parada é obrigatória mesmo se nenhum outro veículo estiver passando.",
+        "Estacionamento permitido é um comando diferente. A placa PARE não autoriza estacionar.",
+        "Via sem saída é uma informação sobre o trajeto, não o comando do PARE."
+      ]
+    },
+    {
+      "id": 9,
+      "question": "O que indica uma placa triangular invertida de borda vermelha?",
+      "options": [
+        "Dê a preferência",
+        "Curva à direita",
+        "Proibido retornar",
+        "Escola"
+      ],
+      "correctIndex": 0,
+      "reference": "MBST I, R-2",
+      "rationales": [
+        "O triângulo invertido identifica a placa Dê a preferência. Pare se for necessário para ceder a passagem.",
+        "Curva à direita é indicada por uma placa de advertência com o símbolo da curva.",
+        "Proibido retornar é um sinal de regulamentação com o símbolo da manobra proibida.",
+        "A área escolar tem sinalização própria de advertência, não o triângulo invertido."
+      ]
+    },
+    {
+      "id": 10,
+      "question": "Placas amarelas em forma de losango geralmente são de quê?",
+      "options": [
+        "Regulamentação",
+        "Publicidade",
+        "Advertência",
+        "Indicação de serviços"
+      ],
+      "correctIndex": 2,
+      "reference": "MBST II",
+      "rationales": [
+        "As placas de regulamentação comunicam obrigações, restrições ou proibições; o losango amarelo geralmente é de advertência.",
+        "Publicidade não é a função dessa sinalização de trânsito.",
+        "O losango amarelo geralmente chama a atenção para uma condição da via ou um perigo à frente.",
+        "Indicação de serviços orienta onde encontrar um serviço, em vez de avisar sobre uma condição de risco."
+      ]
+    },
+    {
+      "id": 11,
+      "question": "O amarelo no semáforo indica o quê?",
+      "options": [
+        "Acelerar",
+        "Parar, salvo se não for seguro",
+        "Estacionar",
+        "Via livre sem restrição"
+      ],
+      "correctIndex": 1,
+      "reference": "MBST V",
+      "rationales": [
+        "Acelerar para tentar passar no amarelo desrespeita o sentido do aviso e aumenta o risco de colisão.",
+        "Ao ver o amarelo, pare antes da linha de retenção se puder fazê-lo com segurança.",
+        "O amarelo não autoriza estacionar nem transforma a faixa em área de estacionamento.",
+        "A indicação de passagem é a luz verde, e mesmo ela não autoriza bloquear o cruzamento."
+      ]
+    },
+    {
+      "id": 12,
+      "question": "Linha amarela contínua separando fluxos opostos indica?",
+      "options": [
+        "Ultrapassagem livre",
+        "Proibição de transpor a linha",
+        "Estacionamento permitido",
+        "Fim de pista"
+      ],
+      "correctIndex": 1,
+      "reference": "MBST IV e CTB, art. 203, V",
+      "rationales": [
+        "A linha contínua impede cruzá-la para executar uma ultrapassagem pela contramão.",
+        "A linha amarela contínua no eixo separa sentidos opostos e impõe restrição à sua transposição.",
+        "O estacionamento é regulado por outros sinais e regras, não pela cor dessa linha divisória.",
+        "A marca separa sentidos de tráfego; por si só não informa que a pista termina."
+      ]
+    },
+    {
+      "id": 13,
+      "question": "Mesmo com sinal verde, se o cruzamento estiver bloqueado, deve-se?",
+      "options": [
+        "Entrar e aguardar",
+        "Buzinar",
+        "Esperar antes de entrar",
+        "Subir na calçada"
+      ],
+      "correctIndex": 2,
+      "reference": "CTB, art. 45",
+      "rationales": [
+        "Entrar sem espaço do outro lado pode deixar o veículo no meio do cruzamento quando o sinal mudar.",
+        "Buzinar não desobstrui o cruzamento nem dá autorização para entrar nele.",
+        "Espere antes de entrar até haver espaço para cruzar sem bloquear a passagem.",
+        "A calçada é destinada a pedestres e não é desvio para contornar o congestionamento."
+      ]
+    },
+    {
+      "id": 14,
+      "question": "Qual é a finalidade das placas de indicação?",
+      "options": [
+        "Aplicar multas",
+        "Orientar destinos e serviços",
+        "Proibir todas as manobras",
+        "Substituir o semáforo"
+      ],
+      "correctIndex": 1,
+      "reference": "MBST III",
+      "rationales": [
+        "Uma placa de indicação não tem por finalidade impor multa; ela informa e orienta.",
+        "Ela ajuda a localizar destinos, seguir rotas e encontrar serviços.",
+        "Proibições são função da sinalização de regulamentação; uma indicação não proíbe manobras por si só.",
+        "A placa de indicação não controla a passagem nem substitui o semáforo."
+      ]
+    },
+    {
+      "id": 15,
+      "question": "Em rotatória sem sinalização específica, quem tem preferência?",
+      "options": [
+        "Quem entra mais rápido",
+        "Quem vem pela esquerda",
+        "Quem já circula na rotatória",
+        "Quem buzina"
+      ],
+      "correctIndex": 2,
+      "reference": "CTB, art. 29, III, b",
+      "rationales": [
+        "Chegar mais rápido não dá prioridade em uma rotatória.",
+        "A posição à esquerda, sozinha, não decide a preferência; o critério é já estar circulando.",
+        "Quem já circula na rotatória tem preferência quando não houver sinalização específica em contrário.",
+        "Buzinar não cria preferência de passagem."
+      ]
+    }
+  ]
+}
